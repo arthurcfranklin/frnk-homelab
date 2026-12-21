@@ -1,10 +1,44 @@
-# FRNK HOME LAB
+# **FRNK** Homelab
 
-**IT Infrastructure · Monitoring · Security**
+### Infrastructure & IT Operations
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue) ![Lifecycle](https://img.shields.io/badge/lifecycle-decommissioned-64748b) ![Proxmox](https://img.shields.io/badge/Proxmox_VE-9.3.1-E57000)
+Virtualization · Networking · Monitoring · Observability · Security
 
-English (US) | [Português (Brasil)](README.pt-BR.md)
+
+![Version](https://img.shields.io/badge/version-1.0.0-blue?style=flat)
+![Status](https://img.shields.io/badge/status-Decommissioned-lightgrey?style=flat)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat)](LICENSE)
+
+![Proxmox VE](https://img.shields.io/badge/Proxmox_VE-E57000?style=flat&logo=proxmox&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white)
+![Windows 11](https://img.shields.io/badge/Windows_11-0078D4?style=flat)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
+![AlmaLinux](https://img.shields.io/badge/AlmaLinux-1D6DAB?style=flat&logo=almalinux&logoColor=white)
+
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=flat)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Passbolt](https://img.shields.io/badge/Passbolt-585CE5?style=flat&logo=passbolt&logoColor=white)
+![AdGuard Home](https://img.shields.io/badge/AdGuard_Home-68BC71?style=flat&logo=adguard&logoColor=white)
+![LibreNMS](https://img.shields.io/badge/LibreNMS-lightgrey?style=flat)
+
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![Let's Encrypt](https://img.shields.io/badge/Let's_Encrypt-003A70?style=flat&logo=letsencrypt&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat&logo=nginx&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=flat&logo=apache&logoColor=white)
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![OpenSSH](https://img.shields.io/badge/OpenSSH-333333?style=flat)
+
+
+**English (US)** | [Português (Brasil)](README.pt-BR.md)
+
+</div>
+
+---
 
 ## Overview
 
@@ -106,7 +140,7 @@ Zabbix collected system metrics through passive Agent 2 checks and Proxmox API r
 
 ## Networking & DNS
 
-The laboratory used the private subnet `192.168.209.0/24`, VMware NAT gateway `192.168.209.2` and Proxmox bridge `vmbr0`. AdGuard Home provided internal DNS rewrites for `arthurfranklin.net.br` and DNS-over-HTTPS upstream resolution. Windows NRPT directed laboratory-domain queries to the internal resolver without changing the physical adapter DNS settings.
+The laboratory used the private subnet `192.168.209.0/24` NAT gateway `192.168.209.2` and Proxmox bridge `vmbr0`. AdGuard Home provided internal DNS rewrites for `arthurfranklin.net.br` and DNS-over-HTTPS upstream resolution. Windows NRPT directed laboratory-domain queries to the internal resolver without changing the physical adapter DNS settings.
 
 ![AdGuard dashboard](screenshots/adguard/01-dashboard.png)
 ![DNS rewrites](screenshots/adguard/02-dns-rewrites.png)
@@ -151,12 +185,6 @@ Version 1.0.0 is decommissioned. Five TLS certificates were revoked, ten ACME ac
 
 [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md)
 
-## Author
-
-**Arthur Franklin** — IT Infrastructure, Technical Support & Monitoring
-
-[GitHub](https://github.com/arthurcfranklin)
-
 ---
 
-FRNK HOME LAB v1.0.0 · Historical Infrastructure Documentation
+Developed by **Arthur Franklin** · [Português](README.pt-BR.md) · [MIT License](LICENSE)
