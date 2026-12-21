@@ -1,0 +1,76 @@
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables and credentials
+.env
+.env.*
+*.secret
+*.secrets
+*credentials*
+*recovery-kit*
+*recovery-key*
+cloudflare.ini
+
+# Cryptographic material
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.gpg
+*.asc
+*.kdbx
+id_rsa*
+id_ed25519*
+
+# Virtual machines and disk images
+*.vmdk
+*.vmx
+*.vmsn
+*.vmsd
+*.vmem
+*.vmss
+*.qcow2
+*.vhd
+*.vhdx
+*.iso
+*.ova
+*.ovf
+
+# Backups and database dumps
+*.bak
+*.backup
+*.sql
+*.dump
+*.tar
+*.tar.gz
+*.tar.zst
+*.zip
+*.7z
+*.zst
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.old
+
+# Private and unreviewed content
+private/
+raw/
+drafts/
+backups/
+secrets/
+exports/
+screenshots/raw/
+screenshots/unreviewed/
